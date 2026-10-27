@@ -1,0 +1,2 @@
+# FX-ai
+AI FX
