@@ -1,1 +1,12 @@
-.FX-v1.0.55.apk"
+/* FX website ki settings — sirf yahi file edit karo.
+   Quotes ("...") ke andar hi badlo. */
+window.FX_CONFIG = {
+  // APK ka direct download link (GitHub Release: tag "Fxai", file FX-v1.0.55.apk)
+  APK_URL: "https://github.com/NASIM-boss/FX-ai/releases/download/Fxai/FX-v1.0.55.apk",
+  // abhi ka version
+  VERSION: "1.0.55",
+  // file ka size
+  SIZE: "39.5 MB",
+  // license ke liye WhatsApp ya Telegram link (jaise "https://wa.me/91XXXXXXXXXX" ya "https://t.me/username")
+  CONTACT_URL: ""
+};
