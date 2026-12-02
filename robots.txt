@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://nasim-boss.github.io/FX-ai/sitemap.xml
