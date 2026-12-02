@@ -7,6 +7,6 @@ window.FX_CONFIG = {
   VERSION: "1.0.55",
   // file ka size
   SIZE: "39.5 MB",
-  // license ke liye WhatsApp ya Telegram link (jaise "https://wa.me/91XXXXXXXXXX" ya "https://t.me/username")
+  // license ke liye Instagram ya Telegram link (jaise "https://www.instagram.com/nasim__444.fx?knvt=MWZqdTF5NGE5MnhnbA==" ya "https://t.me/username")
   CONTACT_URL: ""
 };
